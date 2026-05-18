@@ -59,7 +59,7 @@ export default function Products() {
         
         <h1 className="text-8xl md:text-[11rem] font-royal font-black leading-[0.8] uppercase tracking-tighter">
           {isRtl ? (
-            <>تصاميم <br /> <span className="italic font-serif text-luxury-gold font-light lowercase">استثنائية</span></>
+            <>تصاميم <br /> <span className="italic font-serif text-luxury-gold font-bold lowercase">استثنائية</span></>
           ) : (
             <>Exquisite <br /> <span className="italic font-serif text-luxury-gold font-light transform translate-x-20 inline-block capitalize">Creations</span></>
           )}

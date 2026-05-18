@@ -49,7 +49,7 @@ export default function Home() {
 
               <h1 className="text-7xl md:text-[13rem] font-royal font-black mb-8 leading-[0.8] uppercase tracking-tighter text-white gold-glow">
                 {language === 'ar' ? (
-                  <>ماري <br /> <span className="text-luxury-gold italic font-serif font-light lowercase">للزهور</span></>
+                  <>ماري <br /> <span className="text-luxury-gold italic font-serif font-bold lowercase">للزهور</span></>
                 ) : (
                   <>Marie <br /> <span className="text-luxury-gold italic font-serif font-light transform -translate-x-10 inline-block capitalize">Flowers</span></>
                 )}
