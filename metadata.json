@@ -1,0 +1,8 @@
+{
+  "name": "Marie Flowers",
+  "description": "A high-end, luxury flower boutique website featuring realistic floral imagery, sophisticated animations, and a premium shopping experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
